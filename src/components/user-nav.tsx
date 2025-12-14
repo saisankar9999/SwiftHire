@@ -17,7 +17,6 @@ import {
 } from "@/components/ui/dropdown-menu"
 import { CANDIDATE_PROFILE } from "@/lib/data"
 import { LogOut, Settings, User } from "lucide-react"
-import Image from "next/image"
 
 export function UserNav() {
   return (
@@ -25,7 +24,7 @@ export function UserNav() {
       <DropdownMenuTrigger asChild>
         <Button variant="ghost" className="relative h-10 w-full justify-start gap-2 px-2">
            <Avatar className="h-8 w-8">
-              <Image src={`https://i.pravatar.cc/150?u=${CANDIDATE_PROFILE.email}`} alt={CANDIDATE_PROFILE.name} width={32} height={32} />
+              <AvatarImage src={`https://i.pravatar.cc/150?u=${CANDIDATE_PROFILE.email}`} alt={CANDIDATE_PROFILE.name} />
               <AvatarFallback>{CANDIDATE_PROFILE.name.charAt(0)}</AvatarFallback>
             </Avatar>
             <div className="flex flex-col items-start text-left">
